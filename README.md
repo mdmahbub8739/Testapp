@@ -1,0 +1,2 @@
+# Testapp
+Kotlin project scrapping 
